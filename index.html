@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+      }
+      .neptune {
+        /* background-size: cover; */
+        /* background-image: url("https://github.com/CogniSolver/solar-system/blob/main/images/sun.png?raw=true");
+        background-repeat: no-repeat; */
+        border: 1px, solid, white;
+        width: 100%;
+        aspect-ratio: 1/1;
+        border-radius: 100%;
+        border-style: dotted;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: mymove 1000s infinite linear;
+      }
+      @keyframes mymove {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      .uranus {
+        border: 1px, solid, white;
+        width: 65%;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+        border-style: dotted;
+        display: flex;
+        /* position: absolute; */
+        align-items: center;
+        justify-content: center;
+        animation: mymove 100s infinite linear;
+      }
+      .saturn {
+        border: 1px, solid, white;
+        width: 65%;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+        border-style: dotted;
+        display: flex;
+        /* position: absolute; */
+        align-items: center;
+        justify-content: center;
+        animation: mymove 100s infinite linear;
+      }
+      .jupiter {
+        border: 1px, solid, white;
+        width: 65%;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+        border-style: dotted;
+        display: flex;
+        /* position: absolute; */
+        align-items: center;
+        justify-content: center;
+        animation: mymove 100s infinite linear;
+      }
+      .mars {
+        border: 1px, solid, white;
+        width: 65%;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+        border-style: dotted;
+        display: flex;
+        /* position: absolute; */
+        align-items: center;
+        justify-content: center;
+        animation: mymove 100s infinite linear;
+      }
+      .earth {
+        border: 1px, solid, white;
+        width: 65%;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+        border-style: dotted;
+        display: flex;
+        /* position: absolute; */
+        align-items: center;
+        justify-content: center;
+        animation: mymove 100s infinite linear;
+      }
+      .venus {
+        border: 1px, solid, white;
+        width: 65%;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+        border-style: dotted;
+        display: flex;
+        /* position: absolute; */
+        align-items: center;
+        justify-content: center;
+        animation: mymove 100s infinite linear;
+      }
+      .mercury {
+        border: 1px, solid, white;
+        width: 65%;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+        border-style: dotted;
+        display: flex;
+        /* position: absolute; */
+        align-items: center;
+        justify-content: center;
+        animation: mymove 100s infinite linear;
+      }
+      body {
+        background-color: black;
+        position: relative;
+        display: flex;
+        /* align-items: center; */
+        justify-content: center;
+      }
+      .sun {
+        width: 100%;
+        aspect-ratio: 1/1;
+      }
+      .neptuneIMG {
+        position: absolute;
+        width: 10%;
+        left: -5%;
+      }
+      .uranusIMG {
+        position: absolute;
+        width: 10%;
+        left: -5%;
+      }
+      .saturnIMG {
+        position: absolute;
+        width: 10%;
+        left: -5%;
+      }
+      .jupiterIMG {
+        position: absolute;
+        width: 10%;
+        left: -5%;
+      }
+      .marsIMG {
+        position: absolute;
+        width: 10%;
+        left: -5%;
+      }
+      .earthIMG {
+        position: absolute;
+        width: 10%;
+        left: -5%;
+      }
+      .venusIMG {
+        position: absolute;
+        width: 10%;
+        left: -5%;
+        z-index: 1;
+      }
+      .mercuryIMG {
+        position: absolute;
+        width: 20%;
+        left: -10%;
+      }
+      img {
+        animation: mymove 2s linear infinite;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="neptune">
+      <img src="./realPics/neptune.png" alt="" class="neptuneIMG" />
+      <div class="uranus">
+        <img src="./realPics/uranus.png" alt="" class="uranusIMG" />
+        <div class="saturn">
+          <img src="./realPics/saturn.png" alt="" class="saturnIMG" />
+          <div class="jupiter">
+            <img src="./realPics/jupiter.png" alt="" class="jupiterIMG" />
+            <div class="mars">
+              <img src="./realPics/mars.png" alt="" class="marsIMG" />
+              <div class="earth">
+                <img src="./realPics/earth.png" alt="" class="earthIMG" />
+                <div class="venus">
+                  <img src="./realPics/venus.png" alt="" class="venusIMG" />
+                  <div class="mercury">
+                    <img
+                      src="./realPics/mercury.png"
+                      alt=""
+                      class="mercuryIMG"
+                    />
+                    <img src="./realPics/sun.png" alt="" class="sun" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
